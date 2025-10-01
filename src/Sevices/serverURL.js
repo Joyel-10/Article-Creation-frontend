@@ -1,1 +1,1 @@
-export const serverURL  = 'https://article-creation-backend.onrender.com/'; 
+export const serverURL = "https://article-creation-backend-1.onrender.com"
